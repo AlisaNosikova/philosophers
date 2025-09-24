@@ -31,6 +31,7 @@ public class Main {
                 throw new RuntimeException(e);
             }
             try {
+                //new message
                 Thread.sleep(500);
                 System.out.println("философ " + number + "освободил вилку" + index1);
                 System.out.println("философ " + number + "освободил вилку" + index2);
